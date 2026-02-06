@@ -1,0 +1,7 @@
+{
+  "name": "OrchestraAI - Multi-Agent System",
+  "description": "A sophisticated multi-agent orchestrator application providing specialized assistance in Entertainment, Healthcare, and Education using the Gemini 3 Pro model.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
